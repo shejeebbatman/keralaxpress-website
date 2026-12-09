@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kerala Xpress provides reliable Pan-India courier and delivery solutions for e-commerce sellers, retailers and growing brands.">
+  <meta name="theme-color" content="#092b66">
+  <title>Kerala Xpress | Delivering Your Promises, On Time.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">
+    <p>Reliable Pan-India Courier &amp; Delivery Solutions for Your Business</p>
+    <a href="#contact">Talk to our team <span>↗</span></a>
+  </div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Kerala Xpress home">
+        <span class="brand-mark">K<span>X</span></span>
+        <span class="brand-name">KERALA <b>XPRESS</b><small>COURIER &amp; DELIVERY</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="#top">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#clients">Our Clients</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="login-link" href="https://erp.keralaxpress.com/web/login" target="_blank" rel="noopener">Seller Login</a>
+        <a class="btn btn-primary btn-small" href="https://erp.keralaxpress.com/seller/signup" target="_blank" rel="noopener">Register Now <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow hero-glow-one"></div><div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow light"><span class="eyebrow-dot"></span> SHIPPING MADE SIMPLE</div>
+          <h1>Delivering Your Promises,<br><span>On Time.</span></h1>
+          <p class="hero-lead">Reliable Pan-India courier and delivery solutions designed to help e-commerce sellers, retailers and growing businesses move forward.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-white" href="https://erp.keralaxpress.com/seller/signup" target="_blank" rel="noopener">Start Shipping <span>↗</span></a>
+            <a class="btn btn-outline-light" href="#tracking">Track Your Shipment <span>→</span></a>
+          </div>
+          <div class="hero-note"><span class="note-check">✓</span> From pickup to the last mile, we're with your business.</div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="delivery-card">
+            <div class="delivery-card-top"><span class="mini-label">KERALA XPRESS</span><span class="live-dot">● LIVE</span></div>
+            <div class="parcel-scene">
+              <div class="parcel parcel-back"></div><div class="parcel parcel-front"><i></i></div>
+              <div class="parcel-tape"></div>
+            </div>
+            <div class="delivery-route"><div><span class="route-dot"></span><b>Pickup</b><small>Seller location</small></div><div class="route-line"></div><div><span class="route-dot red"></span><b>Delivery</b><small>Customer doorstep</small></div></div>
+            <div class="delivery-card-bottom"><span>YOUR BUSINESS. OUR PRIORITY.</span><strong>01 <small>/ 02</small></strong></div>
+          </div>
+          <div class="float-tag tag-top"><span class="tag-icon">↗</span><div><b>Pan-India</b><small>Delivery network</small></div></div>
+          <div class="float-tag tag-bottom"><span class="tag-icon red-icon">₹</span><div><b>COD Remittance</b><small>Within 48 hours</small></div></div>
+          <div class="hero-stamp">MOVE<br><b>FORWARD</b><span>WITH US</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>BUILT FOR SELLERS</span><span class="hero-bottom-line"></span><span>POWERED BY SERVICE</span><span class="hero-bottom-line"></span><span>READY TO DELIVER</span></div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div><strong>Pan-India</strong><span>Delivery reach</span></div>
+        <div><strong>48 Hours</strong><span>COD remittance</span></div>
+        <div><strong>Free Pickup</strong><span>Across Kerala</span></div>
+        <div><strong>Real-Time</strong><span>Shipment tracking</span></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-panel">
+            <span class="panel-kicker">OUR PROMISE</span>
+            <div class="big-x">X<span>.</span></div>
+            <h3>Every parcel<br>has a purpose.</h3>
+            <p>We help your business deliver more than a package.</p>
+            <div class="panel-bottom"><span>KERALA XPRESS</span><span>EST. FOR GROWTH</span></div>
+          </div>
+          <div class="about-side-note"><span class="side-note-line"></span> YOUR DELIVERY PARTNER</div>
+        </div>
+        <div class="about-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> WHO WE ARE</div>
+          <h2>More than delivery.<br><span>A partner in your growth.</span></h2>
+          <p class="section-lead">Kerala Xpress is a courier and delivery company committed to making shipping simpler for e-commerce sellers, retailers and direct-to-consumer brands.</p>
+          <p>Started in Kerala with a clear focus on helping businesses serve their customers better, we are building a Pan-India delivery network supported by dependable service, smart technology and a seller-first approach.</p>
+          <p>From order pickup to last-mile delivery, we work to make every shipment a smooth experience for you and your customers.</p>
+          <a class="text-link" href="#contact">Get to know us <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> WHAT WE DO</div>
+          <h2>Shipping solutions that<br><span>move business forward.</span></h2>
+          <p>Everything you need to manage deliveries and give your customers a better experience.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal"><div class="service-icon">↗</div><span class="service-number">01</span><h3>Courier &amp; Delivery</h3><p>Dependable shipping solutions to help your products reach customers across India.</p><a href="#contact" aria-label="Ask about Courier and Delivery">↗</a></article>
+          <article class="service-card reveal"><div class="service-icon">₹</div><span class="service-number">02</span><h3>Cash on Delivery</h3><p>Give customers a convenient payment option with COD remittance within 48 hours.</p><a href="#contact" aria-label="Ask about COD">↗</a></article>
+          <article class="service-card reveal"><div class="service-icon">◎</div><span class="service-number">03</span><h3>Real-Time Tracking</h3><p>Stay informed about shipment progress with easy online tracking.</p><a href="#tracking" aria-label="Track a shipment">↗</a></article>
+          <article class="service-card reveal"><div class="service-icon">⌘</div><span class="service-number">04</span><h3>Seller API Integration</h3><p>Connect your online store and simplify order processing through integration.</p><a href="#contact" aria-label="Ask about API integration">↗</a></article>
+          <article class="service-card reveal"><div class="service-icon">⌂</div><span class="service-number">05</span><h3>Free Pickup Across Kerala</h3><p>Make shipping easier with pickup support for sellers across Kerala.</p><a href="#contact" aria-label="Ask about pickup">↗</a></article>
+          <article class="service-card reveal"><div class="service-icon">✳</div><span class="service-number">06</span><h3>Dedicated Support</h3><p>Get priority assistance and helpful support for your delivery queries.</p><a href="#contact" aria-label="Contact support">↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tracking-section" id="tracking">
+      <div class="container tracking-grid">
+        <div class="tracking-copy reveal">
+          <div class="eyebrow light"><span class="eyebrow-dot"></span> TRACK &amp; TRACE</div>
+          <h2>Your shipment.<br><span>One step away.</span></h2>
+          <p>Enter your tracking number to check your shipment status and follow its journey.</p>
+          <div class="tracking-points"><span>✓ Easy tracking</span><span>✓ Shipment updates</span><span>✓ Anytime access</span></div>
+        </div>
+        <form class="tracking-form reveal" id="trackingForm">
+          <div class="tracking-form-icon">⌕</div>
+          <span class="form-kicker">SHIPMENT TRACKING</span>
+          <h3>Where is your parcel?</h3>
+          <label for="trackingNumber">Enter your tracking number</label>
+          <div class="tracking-input-wrap"><input id="trackingNumber" name="trackingNumber" type="text" placeholder="e.g. KX123456789" autocomplete="off" required><button type="submit" aria-label="Track shipment">→</button></div>
+          <p class="form-message" id="trackingMessage" aria-live="polite">Your tracking details will open in our tracking portal.</p>
+          <div class="secure-note"> <span>⌑</span> Secure shipment lookup</div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section process-section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> SIMPLE SHIPPING</div>
+          <h2>From your store<br><span>to their doorstep.</span></h2>
+          <p>A straightforward shipping journey, with your business at the centre.</p>
+        </div>
+        <div class="process-grid">
+          <div class="process-step reveal"><span class="step-no">01</span><div class="step-icon">＋</div><h3>Register</h3><p>Create your seller account and get started with Kerala Xpress.</p></div>
+          <div class="process-step reveal"><span class="step-no">02</span><div class="step-icon">▣</div><h3>Book Orders</h3><p>Add your shipment details through the seller portal or integration.</p></div>
+          <div class="process-step reveal"><span class="step-no">03</span><div class="step-icon">⌂</div><h3>Pickup &amp; Ship</h3><p>We coordinate pickup and move your parcel through the delivery network.</p></div>
+          <div class="process-step reveal"><span class="step-no">04</span><div class="step-icon">✓</div><h3>Deliver</h3><p>Your parcel reaches the customer, while you follow its progress.</p></div>
+        </div>
+        <div class="process-cta"><p>Ready to simplify your shipping?</p><a class="btn btn-primary" href="https://erp.keralaxpress.com/seller/signup" target="_blank" rel="noopener">Create Your Seller Account <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="why-section">
+      <div class="container why-grid">
+        <div class="why-copy reveal">
+          <div class="eyebrow light"><span class="eyebrow-dot"></span> THE KERALA XPRESS DIFFERENCE</div>
+          <h2>Built around<br><span>your business.</span></h2>
+          <p>We believe shipping should support your growth, not slow it down. That's why we focus on the services that matter to online sellers.</p>
+          <a class="btn btn-white" href="#contact">Let's Work Together <span>↗</span></a>
+        </div>
+        <div class="why-list reveal">
+          <div><span>01</span><b>Pan-India Delivery</b><i>→</i></div>
+          <div><span>02</span><b>COD Remittance Within 48 Hours</b><i>→</i></div>
+          <div><span>03</span><b>Real-Time Shipment Tracking</b><i>→</i></div>
+          <div><span>04</span><b>Easy Order Management</b><i>→</i></div>
+          <div><span>05</span><b>Free Pickup Across Kerala</b><i>→</i></div>
+          <div><span>06</span><b>Dedicated Seller Support</b><i>→</i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section clients-section" id="clients">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> GROWING TOGETHER</div>
+          <h2>Our clients, <span>our partners.</span></h2>
+          <p>We value every business that trusts us with its deliveries.</p>
+        </div>
+        <div class="client-marquee" aria-label="Client showcase">
+          <div class="client-track">
+            <span>CLIENT 01</span><span>CLIENT 02</span><span>CLIENT 03</span><span>CLIENT 04</span><span>CLIENT 05</span><span>CLIENT 06</span><span>CLIENT 07</span><span>CLIENT 08</span><span>CLIENT 09</span><span>CLIENT 10</span>
+            <span>CLIENT 01</span><span>CLIENT 02</span><span>CLIENT 03</span><span>CLIENT 04</span><span>CLIENT 05</span><span>CLIENT 06</span><span>CLIENT 07</span><span>CLIENT 08</span><span>CLIENT 09</span><span>CLIENT 10</span>
+          </div>
+        </div>
+        <div class="api-client-heading"><span class="api-line"></span><div><b>API INTEGRATED CLIENTS</b><small>Connected for smarter order management</small></div><span class="api-line"></span></div>
+        <div class="api-marquee"><div class="api-track">
+          <span>API CLIENT 01</span><span>API CLIENT 02</span><span>API CLIENT 03</span><span>API CLIENT 04</span><span>API CLIENT 05</span><span>API CLIENT 06</span><span>API CLIENT 07</span><span>API CLIENT 08</span><span>API CLIENT 09</span><span>API CLIENT 10</span><span>API CLIENT 11</span><span>API CLIENT 12</span>
+          <span>API CLIENT 13</span><span>API CLIENT 14</span><span>API CLIENT 15</span><span>API CLIENT 16</span><span>API CLIENT 17</span><span>API CLIENT 18</span><span>API CLIENT 19</span><span>API CLIENT 20</span><span>API CLIENT 21</span><span>API CLIENT 22</span><span>API CLIENT 23</span><span>API CLIENT 24</span>
+        </div></div>
+        <p class="placeholder-note">Replace these sample client labels with your approved client names or logos before publishing.</p>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="container reviews-wrap">
+        <div class="section-heading centered reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> SELLER EXPERIENCES</div>
+          <h2>Trust is delivered<br><span>one shipment at a time.</span></h2>
+          <p>We appreciate the businesses that choose Kerala Xpress.</p>
+        </div>
+        <div class="review-placeholder reveal">
+          <div class="quote-mark">“</div>
+          <h3>Your experience matters to us.</h3>
+          <p>Customer reviews will appear here once approved testimonials are added.</p>
+          <a class="text-link" href="#contact">Share your feedback <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <div class="eyebrow light"><span class="eyebrow-dot"></span> LET'S CONNECT</div>
+          <h2>Let's get your<br><span>business moving.</span></h2>
+          <p>Have a question or want to start shipping with us? Get in touch with our team.</p>
+          <a class="btn btn-white" href="https://erp.keralaxpress.com/seller/signup" target="_blank" rel="noopener">Become a Seller <span>↗</span></a>
+        </div>
+        <div class="contact-details reveal">
+          <a href="tel:+919400662693"><span class="contact-icon">☎</span><span><small>CALL US</small><b>+91 94006 62693</b></span><i>↗</i></a>
+          <a href="mailto:info@keralaxpress.com"><span class="contact-icon">✉</span><span><small>EMAIL US</small><b>info@keralaxpress.com</b></span><i>↗</i></a>
+          <div><span class="contact-icon">⌖</span><span><small>VISIT US</small><b>Vazhiambalam, Bypass NH66,<br>Moonnupeedika, Thrissur 680681,<br>Kerala, India</b></span></div>
+          <a href="https://www.keralaxpress.com" target="_blank" rel="noopener"><span class="contact-icon">◎</span><span><small>WEBSITE</small><b>keralaxpress.com</b></span><i>↗</i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark">K<span>X</span></span><span class="brand-name">KERALA <b>XPRESS</b><small>COURIER &amp; DELIVERY</small></span></a>
+      <p>Delivering Your Promises, On Time.</p>
+      <div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#tracking">Track Shipment</a><a href="#contact">Contact</a><a href="https://erp.keralaxpress.com/web/login" target="_blank" rel="noopener">Seller Login</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Kerala Xpress. All rights reserved.</span><span>Made to move your business forward.</span></div>
+  </footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+  <script src="script.js"></script>
+</body>
+</html>
